@@ -22,13 +22,16 @@ export function Works() {
             Open a project to view the full image set.
           </p>
 
-          <div className="mt-12 grid grid-cols-1 gap-8 md:grid-cols-2">
+          <div className="mt-12 grid grid-cols-1 gap-8 md:grid-cols-2 xl:grid-cols-3">
             {PROJECTS.map((project) => (
               <Link key={project.slug} to={`/project/${project.slug}`} className="group border border-line bg-night">
                 <div className="aspect-[16/10] overflow-hidden">
                   <img
                     src={publicUrl(project.cover)}
-                    alt={project.images[0]?.alt ?? project.title}
+                    alt={
+                      project.images.find((image) => image.src === project.cover)?.alt ??
+                      project.title
+                    }
                     className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-[1.03]"
                   />
                 </div>

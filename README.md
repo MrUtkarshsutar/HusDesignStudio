@@ -16,5 +16,6 @@ npm run build
 - Flat walkthrough frames: `src/data/flatWalkthrough.ts` from `public/flat`
 - Projects: `src/data/projects.ts` from the project folders in `public`
 - Banquet hall images: `public/bounquet hall`
+- Garva hotel images: `public/garva hotel`
 
 Add a new project by placing its images in a folder under `public` and adding that folder to `src/data/projects.ts`.

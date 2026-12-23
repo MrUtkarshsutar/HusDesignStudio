@@ -13,7 +13,7 @@ export function ProjectsSection() {
           After the flat walkthrough, open each project to see the full set of images.
         </p>
 
-        <div className="mt-14 grid grid-cols-1 gap-8 md:grid-cols-2">
+        <div className="mt-14 grid grid-cols-1 gap-8 md:grid-cols-2 xl:grid-cols-3">
           {PROJECTS.map((project) => (
             <Link
               key={project.slug}
@@ -23,7 +23,10 @@ export function ProjectsSection() {
               <div className="aspect-[16/10] overflow-hidden bg-panel">
                 <img
                   src={publicUrl(project.cover)}
-                  alt={project.images[0]?.alt ?? project.title}
+                  alt={
+                    project.images.find((image) => image.src === project.cover)?.alt ??
+                    project.title
+                  }
                   className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-[1.03]"
                 />
               </div>
