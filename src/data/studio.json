@@ -1,0 +1,35 @@
+{
+  "name": "HUS Design Studio",
+  "shortName": "HUS",
+  "tagline": "Interior, exterior, space planning, and renovation.",
+  "founderName": "Shreyas Sutar",
+  "founderRole": "Interior Designer",
+  "cities": ["Moshi"],
+  "address": {
+    "line1": "BA Swardesha",
+    "line2": "Moshi",
+    "country": "India"
+  },
+  "email": "",
+  "phone": "9850362016",
+  "phoneAlt": "9834693521",
+  "whatsapp": "919850362016",
+  "instagram": "https://instagram.com/hus.designstudio",
+  "instagramHandle": "hus.designstudio",
+  "hours": "",
+  "formEndpoint": "",
+  "aboutHeadline": "Spaces planned, designed, and visualised for living and work.",
+  "aboutBio": [
+    "HUS Design Studio is the practice of Shreyas Sutar. The studio works across interior design and decoration, exterior and elevation design, and residential and commercial planning.",
+    "The work covers 2D floor plans and layouts, space planning and optimisation, renovation and remodeling, and 3D visualisation and rendering."
+  ],
+  "disciplines": [
+    "Interior Design & Decoration",
+    "Exterior & Elevation Design",
+    "Residential & Commercial Planning",
+    "2D Floor Plans & Layouts",
+    "Space Planning & Optimization",
+    "Renovation & Remodeling",
+    "3D Visualization & Rendering"
+  ]
+}
